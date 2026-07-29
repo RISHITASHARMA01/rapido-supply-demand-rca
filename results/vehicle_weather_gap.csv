@@ -1,0 +1,10 @@
+vehicle_type,weather,total_demand,total_supply,supply_gap,gap_pct_of_demand,avg_wait_time_min
+bike,rain,107481,47498,59983,55.81,12.7
+bike,clear,531768,492710,39058,7.34,5.1
+auto,clear,379971,352246,27725,7.3,5.3
+bike,extreme_heat,84373,56759,27614,32.73,8.8
+auto,rain,77444,52385,25059,32.36,8.6
+cab,clear,228863,210705,18158,7.93,5.6
+auto,extreme_heat,60159,48606,11553,19.2,6.7
+cab,rain,46153,35213,10940,23.7,7.3
+cab,extreme_heat,36067,31092,4975,13.79,6.2

@@ -1,0 +1,11 @@
+city,hour,weather,vehicle_type,n_observations,avg_demand,avg_supply,avg_supply_gap,avg_wait_time_min
+Mumbai,21,rain,bike,17,153.8,68.1,85.7,12.6
+Delhi,20,rain,bike,7,148.4,63.9,84.6,12.9
+Hyderabad,21,rain,bike,11,145.9,61.5,84.5,13.0
+Hyderabad,19,rain,bike,11,143.9,62.0,81.9,13.4
+Hyderabad,20,rain,bike,11,141.5,60.7,80.7,13.4
+Hyderabad,8,rain,bike,11,132.4,51.7,80.6,14.4
+Mumbai,10,rain,bike,17,138.1,58.4,79.7,13.2
+Mumbai,18,rain,bike,17,152.1,72.4,79.6,12.5
+Mumbai,20,rain,bike,17,149.1,69.8,79.4,12.7
+Delhi,18,rain,bike,7,151.9,72.7,79.1,12.0
